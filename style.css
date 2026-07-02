@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+*{
+   font-family: "Cherry Bomb One", system-ui; 
+}
+body{
+    background-color: rgb(232, 236, 232);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.all{
+    background-color: white;
+    width: 40em;
+    height: 35em;
+    border-radius: 1em;
+    position: relative; 
+     display: flex;
+    flex-direction: column; 
+    justify-content: space-between;
+}
+main{
+position: relative;
+bottom: 2.5em;
+}
+input[type= 'text']{
+   border-radius: 5px;
+   border: none;
+   outline: none;
+   width: 3em;
+   height: 1.5em;
+   font-size: 2em;
+   text-align: center;
+   margin-right: 0.5em;
+   color: rgb(42, 53, 45);
+}
+.input-error{
+    border: red 2px solid;
+}
+.l{
+    background-color: rgb(54, 66, 54);
+    width: 70%;
+    height: 1px;
+    margin-left: 2.4em;
+    margin-bottom: 2em;
+}
+button{
+border-radius: 25em;
+width: 4em;
+height: 4em;
+outline: none;
+border: none;
+background-color: rgb(95, 112, 90);
+margin-left: 38em;
+margin-top: -23em;
+position: relative;
+bottom: 2em;
+}
+input::placeholder{
+    color: rgb(42, 53, 45);
+}
+
+button img{
+    width: 3em;
+    height: 3em;
+}
+button:hover{
+    background-color: rgb(47, 54, 45);
+}
+.age{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+     margin-bottom: 3em;
+     color: rgb(54, 63, 55);
+}
+.pes{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    font-size: 2em;
+    margin-top: 2em;
+    color: rgb(93, 110, 91);
+   
+}
+.line{
+    width: 70%;
+    height: 1px;
+background-color: rgb(49, 65, 52);
+margin-bottom: 31.1em;
+margin-left: 1em;
+}
+.result{
+    font-size: 4.4em;
+    color: #19221b;
+}
+.yy{
+     position: absolute;  
+     bottom: 2em;
+     left: 1em;
+}
+.mm{
+     position: absolute;  
+     bottom: 0.5em;
+     left: 1em;
+}
+
+.dd{
+     position: relative;  
+     bottom: 0px;
+     top: 0.7em;
+     left: 1em;
+}
+.ye, .mo, .da{
+    color: #719973;
+}
